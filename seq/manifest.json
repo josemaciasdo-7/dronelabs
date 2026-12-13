@@ -44,10 +44,10 @@
     {
       "id": "05-eventos",
       "desktop": {
-        "frames": 90
+        "frames": 120
       },
       "mobile": {
-        "frames": 45
+        "frames": 60
       },
       "poster": true
     },
