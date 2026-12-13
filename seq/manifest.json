@@ -54,10 +54,10 @@
     {
       "id": "06-audiovisual",
       "desktop": {
-        "frames": 100
+        "frames": 96
       },
       "mobile": {
-        "frames": 50
+        "frames": 48
       },
       "poster": true
     },
